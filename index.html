@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Tails</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐶</text></svg>">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="bg-sky-50 py-4 sticky top-0 w-full z-50">
+        <div class="flex justify-center">
+            <ul class="flex flex-wrap justify-center gap-4 md:gap-10 font-medium text-slate-800">
+                <li><a href="#home" class="hover:text-yellow-500">Home</a></li>
+                <li><a href="#about" class="hover:text-yellow-500">About</a></li>
+                <li><a href="#services" class="hover:text-yellow-500">Services</a></li>
+                <li><a href="#care" class="hover:text-yellow-500">Care Tips</a></li>
+                <li><a href="#gallery" class="hover:text-yellow-500">Gallery</a></li>
+                <li><a href="#test" class="hover:text-yellow-500">Testimonials</a></li>
+                <li><a href="#contact" class="hover:text-yellow-500">Contact</a></li>
+            </ul>
+        </div>
+        <hr class="border-slate-800 mt-2 border-t-2">
+    </nav>
+
+    <!--hero section-->
+    <section id="home" class="bg-sky-50 py-16">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-10">
+            <div class="text-center md:text-left">
+                <h1 class="text-slate-800 text-5xl md:text-7xl font-extrabold leading-tight">Happy Tails🐾</h1>
+                <p class="mt-4 text-sky-500 text-lg font-medium italic">
+                    Making Tails Wag and Hearts Smile
+                </p>
+                <p class="mt-6 text-slate-600 text-lg leading-relaxed max-w-lg">Providing loving care, grooming,
+                    training, and
+                    wellness
+                    services for your beloved dogs and cats.</p>
+                <button
+                    class="mt-8 bg-slate-800 text-sky-50 px-8 py-4 rounded-full font-semibold hover:bg-yellow-500 transition duration-300 shadow-lg">Book
+                    a Visit</button>
+            </div>
+            <div>
+                <img src="./images/hero.jpg" alt="dog and cat"
+                    class="w-full max-w-sm md:max-w-md mx-auto rounded-3xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- about section -->
+    <section id="about" class="bg-slate-800 py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-sky-50">About Happy Tails</h2>
+            <p class="text-sky-50 mt-6 leading-8 text-base mx-auto ">At Happy Tails, we believe that every dog and cat deserves love,
+            care, and attention. <br>Our mission is to provide a safe and nurturing
+            environment where pets can thrive through expert care, grooming,
+            wellness services, and personalized support.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-10 p-2">
+            <div class="bg-sky-50 p-10 rounded-3xl shadow-lg">
+                <div><img src="./images/dogspecialist.jpg"  class="w-full h-56 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-slate-800 text-center">Dog Care Experts</h3>
+                <p class="mt-3 text-slate-600">Specialized care tailored to your dog's health,happiness, and well-being.</p>
+            </div>
+            <div class="bg-sky-50 p-10 rounded-3xl shadow-lg">
+                <div><img src="./images/catspecialist.jpg"  class="w-full h-56 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-slate-800 text-center">Cat-Friendly Care</h3>
+                <p class="mt-3 text-slate-600">A calm and comfortable space designed to keep cats stress-free and relaxed.</p>
+            </div>
+            <div class="bg-sky-50 p-10 rounded-3xl shadow-lg">
+                <div><img src="./images/vet.jpg"  class="w-full h-56 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-slate-800 text-center">Professional Care</h3>
+                <p class="mt-3 text-slate-600">Experienced staff providing trusted grooming,wellness, and health support.</p>
+            </div>
+            <div class="bg-sky-50 p-10 rounded-3xl shadow-lg">
+               <div><img src="./images/place.jpg"  class="w-full h-56 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-slate-800 text-center">Safe & Loving Care</h3>
+                <p class="mt-3 text-slate-600">Every pet is treated like family with patience,kindness, and attention.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-sky-50 py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-slate-800">Our Services</h2>
+            <p class="text-slate-800 mt-3 leading-8 text-base mx-auto ">From grooming to wellness care, we offer everything your
+            furry companions need to stay healthy, happy, and loved.</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-5 p-2">
+            <div class="bg-slate-800 p-10 rounded-3xl shadow-lg hover:scale-105 transition duration-300">
+                <div><img src="./images/grooming.jpg"  class="w-full h-70 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-sky-50 text-center">Grooming</h3>
+            </div>
+            <div class="bg-slate-800 p-10 rounded-3xl shadow-lg hover:scale-105 transition duration-300">
+                <div><img src="./images/health.jpg"  class="w-full h-70 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-sky-50 text-center">Health checkups</h3>
+            </div>
+            <div class="bg-slate-800 p-10 rounded-3xl shadow-lg hover:scale-105 transition duration-300">
+                <div><img src="./images/training.jpg"  class="w-full h-70 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-sky-50 text-center">Training</h3>
+            </div>
+            <div class="bg-slate-800 p-10 rounded-3xl shadow-lg hover:scale-105 transition duration-300">
+                <div><img src="./images/daycare.jpg"  class="w-full h-70 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-sky-50 text-center">Daycare</h3>
+            </div>
+            <div class="bg-slate-800 p-10 rounded-3xl shadow-lg hover:scale-105 transition duration-300">
+                <div><img src="./images/nutrition.jpg"  class="w-full h-70 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-sky-50 text-center">Nutrition advice</h3>
+            </div>
+            <div class="bg-slate-800 p-10 rounded-3xl shadow-lg hover:scale-105 transition duration-300">
+                <div><img src="./images/play.jpg"  class="w-full h-70 object-cover rounded-2xl" alt=""></div>
+                <h3 class="mt-4 text-xl font-semibold text-sky-50 text-center">Play and activities</h3>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- care tips -->
+    <section id="care" class="bg-slate-800 py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-sky-50 text-center">Pet Care Tips</h2>
+       
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mt-12">
+            <div class="bg-sky-50 p-5 rounded-3xl shadow-lg">
+                <h3 class="text-2xl font-bold text-slate-800 mb-6">🐶Dog Care Tips</h3>
+                 <ul class="space-y-3 text-slate-600">
+                    <li>✔ Provide daily exercise and regular walks.</li>
+                    <li>✔ Ensure access to clean drinking water.</li>
+                    <li>✔ Feed a balanced and nutritious diet.</li>
+                    <li>✔ Schedule routine veterinary checkups.</li>
+                    <li>✔ Maintain regular grooming and hygiene.</li>
+                    <li>✔ Give plenty of love, attention, and playtime.</li>
+                </ul>
+            </div>
+            <div class="bg-sky-50 p-5 rounded-3xl shadow-lg">
+                <h3 class="text-2xl font-bold text-slate-800 mb-6">🐱Cat Care Tips</h3>
+                 <ul class="space-y-3 text-slate-600">
+                    <li>✔ Keep the litter box clean and fresh.</li>
+                    <li>✔ Provide fresh water every day.</li>
+                    <li>✔ Offer scratching posts and toys.</li>
+                    <li>✔ Feed high-quality cat food.</li>
+                    <li>✔ Schedule regular health checkups.</li>
+                    <li>✔ Create a calm and stress-free environment.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- gallery -->
+    <section id="gallery" class="bg-sky-50 py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-slate-800 text-center">Happy moments</h2>
+            <p class="text-center text-slate-800 mt-4">Take a look at some of our adorable furry friends.</p>
+            <div class="flex gap-6 overflow-x-auto mt-12 pb-4">
+                <img src="./images/g7.jpg" class="w-80 h-100 object-cover rounded-3xl shadow-lg flex-shrink-0" alt="">
+                <img src="./images/g2.jpg" class="w-80 h-100 object-cover rounded-3xl shadow-lg flex-shrink-0" alt="">
+                <img src="./images/g1.jpg" class="w-80 h-100 object-cover rounded-3xl shadow-lg flex-shrink-0" alt="">
+                <img src="./images/g8.jpg" class="w-80 h-100 object-cover rounded-3xl shadow-lg flex-shrink-0" alt="">
+                <img src="./images/g4.jpg" class="w-80 h-100 object-cover rounded-3xl shadow-lg flex-shrink-0" alt="">
+                <img src="./images/g3.jpg" class="w-80 h-100 object-cover rounded-3xl shadow-lg flex-shrink-0" alt="">
+                <img src="./images/g5.jpg" class="w-80 h-100 object-cover rounded-3xl shadow-lg flex-shrink-0" alt="">
+                <img src="./images/g6.jpg" class="w-80 h-100 object-cover rounded-3xl shadow-lg flex-shrink-0" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- testimonials -->
+    <section id="test" class="bg-slate-800 py-20">
+         <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-sky-50">What Pet Parents Say</h2>
+            <p class="text-sky-50 mt-6 leading-8 text-base mx-auto "> Hear from pet owners who trust Happy Tails with their furry companions.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 p-2">
+            <div class="p-10 rounded-3xl shadow-lg shadow-mist-500">
+                <p class="text-yellow-500 text-xl text-center">★★★★★</p>
+                <h3 class="mt-4 font-semibold text-sky-50 text-center">Sarah M.</h3>
+                <p class="mt-3 text-sky-50">"The grooming service was amazing! My dog came back looking happy, clean, and well cared for."</p>
+            </div>
+            <div class="p-10 rounded-3xl shadow-lg shadow-mist-500">
+                <p class="text-yellow-500 text-xl text-center">★★★★★</p>
+                <h3 class="mt-4 font-semibold text-sky-50 text-center">James T.</h3>
+                <p class="mt-3 text-sky-50"> "The staff treated my cat with so much patience and care. I couldn't be happier."</p>
+            </div>
+            <div class="p-10 rounded-3xl shadow-lg shadow-mist-500">
+                <p class="text-yellow-500 text-xl text-center">★★★★★</p>
+                <h3 class="mt-4 font-semibold text-sky-50 text-center">Emily</h3>
+                <p class="mt-3 text-sky-50">"Professional service, friendly team, and a wonderful environment for pets."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="bg-sky-50 py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-slate-800 text-center">Contact Us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 mt-10">
+                <div class="space-y-6 text-slate-600">
+                    <h3 class="text-2xl font-semibold text-slate-800 mb-6">Get in touch.</h3>
+                    <p>📍Pet care street <br>Cochin,Kerala</p>
+                    <p>📞+91 123 456 7890</p>
+                    <p>📧info@happytails.com</p>
+                    <p>🕒 Mon - Sat : 9:00 AM - 6:00 PM</p>
+                    <button class="bg-slate-800 text-sky-50 px-8 py-4 rounded-full font-semibold hover:bg-yellow-500 transition duration-300 shadow-lg">Book
+                    a Visit</button>
+                </div>
+                <div class="flex justify-center items-center">
+                    <img src="./images/contact.png" alt="" class="w-full max-w-xs">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-slate-800 py-10">
+         <p class="text-sky-50 text-center">© 2026 Happy Tails. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
